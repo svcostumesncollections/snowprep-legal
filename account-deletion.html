@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete Your Snowprep Account &amp; Data — Snowprep Learning</title>
+<meta name="description" content="How to request deletion of your Snowprep account and associated data. App: Snowprep. Developer: Snowprep Learning (SV Costumes and Collections).">
+<link rel="canonical" href="https://snowprep.svcostumesandcollections.com/account-deletion.html">
+<style>
+  :root{
+    --bg:#f6f8fb;--surface:#ffffff;--text:#172033;--muted:#5a6578;--border:#e2e7ef;
+    --brand:#0f766e;--brand-strong:#0b5c56;--brand-soft:#e6f4f2;--on-brand:#ffffff;
+    --warn-bg:#fff7e6;--warn-border:#e9b44c;--danger:#b42318;--danger-soft:#fdecea;
+    --ok:#067647;--ok-soft:#e7f6ee;--radius:14px;
+    --shadow:0 1px 2px rgba(16,24,40,.05),0 4px 16px rgba(16,24,40,.06);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0e1420;--surface:#151d2b;--text:#e6ebf3;--muted:#9aa6b8;--border:#263247;
+      --brand:#2dd4bf;--brand-strong:#5eead4;--brand-soft:#123532;--on-brand:#06201d;
+      --warn-bg:#2a2214;--warn-border:#a77b23;--danger:#f97066;--danger-soft:#3a1a18;
+      --ok:#47cd89;--ok-soft:#12301f;--shadow:none;}
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Ubuntu,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.7;font-size:16px}
+  a{color:var(--brand);text-underline-offset:2px;overflow-wrap:anywhere}
+  a:hover{color:var(--brand-strong)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+  .site-header{background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+  .bar{max-width:1040px;margin:0 auto;padding:.8rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--text);text-decoration:none}
+  .logo-mark{width:32px;height:32px;border-radius:9px;background:var(--brand);color:var(--on-brand);display:grid;place-items:center;font-weight:800}
+  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem;flex-wrap:wrap}
+  nav a{display:block;padding:.4rem .7rem;border-radius:8px;text-decoration:none;color:var(--muted);font-size:.95rem}
+  nav a:hover,nav a[aria-current="page"]{background:var(--brand-soft);color:var(--brand-strong)}
+  main{max-width:860px;margin:0 auto;padding:2.5rem 1.25rem 3rem}
+  h1{font-size:clamp(1.8rem,4.5vw,2.5rem);line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em}
+  h2{font-size:1.3rem;margin:0 0 .7rem}
+  h3{font-size:1.05rem;margin:1.2rem 0 .4rem}
+  .lead{color:var(--muted);font-size:1.07rem;margin:0 0 1.5rem}
+  .identity{background:var(--surface);border:2px solid var(--brand);border-radius:var(--radius);padding:1.25rem 1.5rem;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;box-shadow:var(--shadow);margin-bottom:1.5rem}
+  .identity div span{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+  .identity div strong{font-size:1.2rem}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(1.25rem,4vw,2rem);box-shadow:var(--shadow);margin-bottom:1.25rem}
+  .badge{display:inline-block;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+    background:var(--brand-soft);color:var(--brand-strong);padding:.2rem .6rem;border-radius:999px;margin-bottom:.5rem}
+  .alert{background:var(--warn-bg);border:1px solid var(--warn-border);border-left-width:6px;border-radius:var(--radius);padding:1.1rem 1.4rem;margin-bottom:1.25rem}
+  .alert h2{font-size:1.15rem;margin-bottom:.4rem}
+  .alert p{margin:.3rem 0}
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:.6rem 0 0}
+  ol.steps>li{counter-increment:s;position:relative;padding:.15rem 0 .7rem 2.6rem}
+  ol.steps>li::before{content:counter(s);position:absolute;left:0;top:.1rem;width:1.9rem;height:1.9rem;border-radius:50%;
+    background:var(--brand);color:var(--on-brand);font-weight:700;display:grid;place-items:center;font-size:.9rem}
+  .btn{display:inline-block;background:var(--brand);color:var(--on-brand);text-decoration:none;font-weight:600;
+    padding:.75rem 1.25rem;border-radius:10px;margin:.4rem 0}
+  .btn:hover{background:var(--brand-strong);color:var(--on-brand)}
+  .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:.5rem}
+  .box{border-radius:12px;padding:1rem 1.2rem;border:1px solid var(--border)}
+  .box h3{margin-top:0}
+  .box ul{margin:.3rem 0 0;padding-left:1.2rem}
+  .box.del{background:var(--danger-soft);border-color:transparent}
+  .box.del h3{color:var(--danger)}
+  .box.keep{background:var(--ok-soft);border-color:transparent}
+  .box.keep h3{color:var(--ok)}
+  .timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.75rem;margin-top:.6rem}
+  .timeline div{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem}
+  .timeline strong{display:block;color:var(--brand-strong)}
+  pre.template{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1rem;white-space:pre-wrap;font-size:.9rem;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:.6rem 0}
+  dl.info{display:grid;grid-template-columns:minmax(140px,220px) 1fr;gap:.45rem 1rem;margin:.6rem 0}
+  dl.info dt{color:var(--muted);font-weight:600}
+  dl.info dd{margin:0}
+  @media (max-width:560px){dl.info{grid-template-columns:1fr}dl.info dd{margin-bottom:.5rem}}
+  .muted{color:var(--muted)}
+  footer{border-top:1px solid var(--border);background:var(--surface);color:var(--muted);font-size:.9rem}
+  footer .bar{padding:1.25rem}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span>Snowprep</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="account-deletion.html" aria-current="page">Delete Account</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Delete your Snowprep account &amp; data</h1>
+  <p class="lead">This page explains how to ask us to delete your <strong>Snowprep</strong> account and the data linked to it, what we delete, what we must keep, and how long it takes. You can use it whether or not the App is still installed.</p>
+
+  <section class="identity" aria-label="App and developer">
+    <div><span>App name</span><strong>Snowprep</strong></div>
+    <div><span>Developer</span><strong>Snowprep Learning</strong></div>
+    <div><span>Legal entity</span><strong>SV Costumes and Collections</strong><br><span style="text-transform:none;letter-spacing:0;font-weight:400">Bengaluru, Karnataka, India</span></div>
+  </section>
+
+  <section class="alert" role="note" aria-labelledby="sub-warning">
+    <h2 id="sub-warning">⚠ Cancel your subscription first</h2>
+    <p><strong>Deleting your Snowprep account does NOT automatically cancel an active Google Play subscription.</strong> Subscriptions are billed by Google Play, so you must cancel them there to stop future charges.</p>
+    <p>Google Play Store → <strong>profile icon</strong> → <strong>Payments &amp; subscriptions</strong> → <strong>Subscriptions</strong> → <strong>Snowprep</strong> → <strong>Cancel subscription</strong>.<br>
+    Or go to <a href="https://play.google.com/store/account/subscriptions" rel="noopener" target="_blank">play.google.com/store/account/subscriptions</a>.</p>
+  </section>
+
+  <section class="card" aria-labelledby="in-app">
+    <span class="badge">Option 1 · App still installed</span>
+    <h2 id="in-app">Delete from inside the app</h2>
+    <ol class="steps">
+      <li>Open the <strong>Snowprep</strong> app and sign in to the account you want to delete.</li>
+      <li>Open <strong>Settings</strong>.</li>
+      <li>Tap <strong>Account → Delete Account</strong>.</li>
+      <li>Read the summary of what will be deleted, then tap <strong>Delete my account</strong> to confirm. You may be asked to sign in again to verify it's you.</li>
+      <li>You'll be signed out, and deletion of your data starts at once.</li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="out-app">
+    <span class="badge">Option 2 · App uninstalled or no access</span>
+    <h2 id="out-app">Request deletion by email</h2>
+    <p>If you have uninstalled Snowprep, changed devices or can't sign in, you can still have your account deleted. Send an email from the <strong>email address registered to your Snowprep account</strong>.</p>
+    <a class="btn" href="mailto:support@svcostumesandcollections.com?subject=Snowprep%20Account%20Deletion%20Request&amp;body=Hello%20Snowprep%20Learning%20team%2C%0D%0A%0D%0APlease%20permanently%20delete%20my%20Snowprep%20account%20and%20all%20associated%20personal%20data.%0D%0A%0D%0ARegistered%20email%20address%3A%20%0D%0AName%20(optional)%3A%20%0D%0AApprox.%20date%20of%20sign-up%20(optional)%3A%20%0D%0A%0D%0AI%20understand%20that%20deleting%20my%20account%20does%20not%20cancel%20any%20active%20Google%20Play%20subscription%2C%20and%20that%20anonymised%20transaction%20records%20may%20be%20retained%20as%20required%20by%20Indian%20tax%2FGST%20law.%0D%0A%0D%0AThank%20you.">✉ Email a deletion request</a>
+    <p class="muted" style="margin:.2rem 0 1rem;font-size:.92rem">This opens your email app with a ready-to-send message to <strong>support@svcostumesandcollections.com</strong>.</p>
+
+    <h3>If the button doesn't work, copy this email:</h3>
+    <pre class="template">To: support@svcostumesandcollections.com
+Subject: Snowprep Account Deletion Request
+
+Hello Snowprep Learning team,
+
+Please permanently delete my Snowprep account and all associated personal data.
+
+Registered email address:
+Name (optional):
+Approx. date of sign-up (optional):
+
+I understand that deleting my account does not cancel any active Google Play
+subscription, and that anonymised transaction records may be retained as
+required by Indian tax/GST law.</pre>
+
+    <h3>What happens next</h3>
+    <ol class="steps">
+      <li>We acknowledge your request within <strong>3 business days</strong>.</li>
+      <li>To protect your account, we check that the request comes from the registered email address. If it comes from a different address, we will ask you to confirm from the registered one.</li>
+      <li>We delete your account and data and email you once deletion is complete.</li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="what">
+    <h2 id="what">What is deleted and what is kept</h2>
+    <div class="split">
+      <div class="box del">
+        <h3>Permanently deleted</h3>
+        <ul>
+          <li>Account profile: email address, user ID and sign-in credentials (Supabase authentication)</li>
+          <li>Learning data: quiz answers, scores, lesson progress, bookmarks and preferences</li>
+          <li>The link between your identity and your RevenueCat subscriber record (the record is deleted or anonymised)</li>
+          <li>Support emails about your account, once your request is closed</li>
+        </ul>
+      </div>
+      <div class="box keep">
+        <h3>Kept for legal reasons</h3>
+        <ul>
+          <li><strong>Anonymised financial and transaction records</strong> (such as order ID, product, amount, date and tax details) for the period Indian tax and GST laws require (CGST Act, 2017; Income-tax Act, 1961). These are no longer linked to your email address or learning profile.</li>
+          <li>Records Google holds about your Google Play purchases, which Google manages under its own privacy policy.</li>
+          <li>Any data we must keep to comply with a legal obligation, court order or ongoing investigation, only for as long as needed.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" style="margin-bottom:0;margin-top:1rem">We never store card, UPI or bank details, so there is no payment data of yours to delete. Deletion cannot be undone. If you sign up again later, you will start with a new, empty account. Your active subscription can be restored to the new account through Google Play until it expires.</p>
+  </section>
+
+  <section class="card" aria-labelledby="timeline">
+    <h2 id="timeline">Timeline</h2>
+    <div class="timeline">
+      <div><strong>Immediately</strong>In-app deletion signs you out and starts removing your data</div>
+      <div><strong>Within 3 business days</strong>We acknowledge email requests</div>
+      <div><strong>Within 30 days</strong>Account and personal data permanently deleted from live systems and backups</div>
+    </div>
+    <p style="margin-bottom:0;margin-top:1rem">We complete every deletion request <strong>within 30 days</strong> of receiving it (for email requests, from when you verify your identity).</p>
+  </section>
+
+  <section class="card" aria-labelledby="partial">
+    <h2 id="partial">Delete some data without deleting your account</h2>
+    <p style="margin-bottom:0">If you want to keep your account but erase your learning history (quiz results and progress), email <a href="mailto:support@svcostumesandcollections.com?subject=Snowprep%20Learning%20Data%20Reset%20Request">support@svcostumesandcollections.com</a> with the subject <em>“Snowprep Learning Data Reset Request”</em> from your registered email address. We will complete it within 30 days.</p>
+  </section>
+
+  <section class="card" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <dl class="info">
+      <dt>App</dt><dd>Snowprep</dd>
+      <dt>Developer</dt><dd>Snowprep Learning</dd>
+      <dt>Legal entity</dt><dd>SV Costumes and Collections, Bengaluru, Karnataka, India</dd>
+      <dt>Email</dt><dd><a href="mailto:support@svcostumesandcollections.com">support@svcostumesandcollections.com</a></dd>
+    </dl>
+    <p class="muted" style="margin-bottom:0">For more on how we handle your data, see our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="bar">
+    <span>© 2026 SV Costumes and Collections. All rights reserved.</span>
+    <span><a href="index.html">Home</a> · <a href="privacy-policy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+  </div>
+</footer>
+</body>
+</html>
